@@ -1,0 +1,10 @@
+ICT CLASS NOTES
+
+1. CPU (Central Processing Unit)
+The CPU is the main part of a computer that processes instructions and performs calculations.
+
+2. DBMS (Database Management System)
+A DBMS is software used to store, organize and manage data in a database.
+
+3. Cloud Computing
+Cloud computing allows users to store and access data and services over the internet.
