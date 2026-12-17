@@ -8,3 +8,14 @@ A DBMS is software used to store, organize and manage data in a database.
 
 3. Cloud Computing
 Cloud computing allows users to store and access data and services over the internet.
+
+Everyday Examples:
+
+1. CPU Example:
+When we open an application on our computer, the CPU processes instructions to run it.
+
+2. DBMS Example:
+A school uses a DBMS to store and manage students' records.
+
+3. Cloud Computing Example:
+Google Drive allows us to store files online and access them from different devices.
